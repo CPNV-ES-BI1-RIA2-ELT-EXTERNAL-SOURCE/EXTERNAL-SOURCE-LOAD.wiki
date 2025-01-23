@@ -1,4 +1,4 @@
-## Résumé du README : EXTERNAL-SOURCE-LOAD
+## EXTERNAL-SOURCE-LOAD
 
 **EXTERNAL-SOURCE-LOAD** est un projet structuré pour faciliter le chargement de sources externes vers un datalake puis vers un DataWarehouse.
 
